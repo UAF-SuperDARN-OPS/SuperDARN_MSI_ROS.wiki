@@ -39,17 +39,18 @@ uafscan information
 * int startup
 * int cnt
 * void* argtable[] - A list of all the argument structs
-* cp     = 9000;    /*unused Alaska cpid, will be reset below  */
+* cp - CPID
 * intsc  = 7;
 * intus  = 0;
-* mppul  = 8;
+* mppul - Number of pulses in the sequence
 * mplgs  = 23;
-* mpinc  = 1500;
+* mpinc - Time between the start of each consecutive pulse
 * dmpinc = 1500;
-* nrang  = 75;
-* rsep   = 45;
-* txpl   = 300;
-* nbaud  = 1;
+* nrang - Number of ranges
+* rsep - Range separation
+* txpl - Pulse length
+* nbaud - Barker code number
+* 
 
 ## Functions
 ### main
